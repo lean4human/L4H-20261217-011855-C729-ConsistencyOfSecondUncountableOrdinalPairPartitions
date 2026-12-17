@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011855-C729-ConsistencyOfSecondUncountableOrdinalPairPartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9f3f1f4dbdaac425ed8811d308f45a25f10057ec266da7a827adccb2848660ff",
+      "source": {
+        "revision": "0f72722d33c19b40334b1904e5e7554288b339f8",
+        "path": "README.md",
+        "sha256": "4e5ea5058de8cc57d838786a8ac1bc9f43e94b069af49a0cbf89b2baa70a1049",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Some of Paul’s Favorite Problems, Budapest, July 1999, Set Theory, item 7.86, printed page 13, PDF page 8, right-hand page. Erdős Problems no. 1170, problem statement and source pointer. Earlier version with the generalized continuum hypothesis in Erdős and Hajnal, printed page 272, PDF page 4.",
+        "prior_credit": "Erdős and Hajnal posed the full-range version with the generalized continuum hypothesis in 1974. The 1999 booklet gives the wider consistency question without a stated generalized continuum hypothesis. Laver and Foreman–Hajnal established the two asymmetric partial bounds described in the assumptions.\n埃尔德什与豪伊瑙尔于 1974 年提出带广义连续统假设的全范围问法。1999 年问题册提出未明列该假设的一致性问题。拉弗和福尔曼、豪伊瑙尔分别得到题面所列的两个非对称分拆界。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it consistent with ZFC that\n\\[\n\\forall\\alpha<\\omega_2,\\qquad \\omega_2\\to(\\alpha)^2_2\\,?\n\\]\nThat is, can a single model of ZFC satisfy the following for every ordinal $\\alpha<\\omega_2$ in that model? Every coloring of the unordered pairs from $\\omega_2$ with two colors has a monochromatic subset of order type exactly $\\alpha$ in the inherited ordinal order.",
+          "title": "Consistency of all smaller ordinal types in two-color partitions of the second uncountable ordinal",
+          "value": "A model of one first-order theory must realize all the partition relations at once. The encoding identifies its second uncountable initial ordinal and describes its own pair colorings and order types."
+        },
+        "zh": {
+          "statement": "以下命题是否与 ZFC 相容？\n\\[\n\\forall\\alpha<\\omega_2,\\qquad \\omega_2\\to(\\alpha)^2_2\\,?\n\\]\n也就是说，是否存在同一个 ZFC 模型，使模型中每个满足 $\\alpha<\\omega_2$ 的序数都具有如下性质？将 $\\omega_2$ 的无序二元子集染成两色，任意染色都存在一个单色子集，且该子集在继承的序数顺序下的序型恰为 $\\alpha$。",
+          "title": "第二不可数序数二色划分涵盖所有较小序型的一致性",
+          "value": "同一个一阶集合论模型须同时满足所有分拆关系。形式化在模型内部确定第二不可数初始序数、二元子集的染色及单色子集的序型。"
+        }
+      }
+    }
+  }
 }
